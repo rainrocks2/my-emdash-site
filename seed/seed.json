@@ -2,14 +2,14 @@
 	"$schema": "https://emdashcms.com/seed.schema.json",
 	"version": "1",
 	"meta": {
-		"name": "Blog Starter",
-		"description": "A blog with posts and pages",
-		"author": "EmDash"
+		"name": "QCP",
+		"description": "QCP company site",
+		"author": "QCP"
 	},
 
 	"settings": {
-		"title": "My Blog",
-		"tagline": "Thoughts on building for the web"
+		"title": "QCP",
+		"tagline": "The company behind RapidReg, LabelPrinters.ie, and Vyzn Print"
 	},
 
 	"collections": [
@@ -178,7 +178,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"text": "A blog about software, design, and the occasional stray thought."
+									"text": "QCP is the parent company of RapidReg, LabelPrinters.ie, and Vyzn Print."
 								}
 							]
 						}
@@ -241,7 +241,7 @@
 				"slug": "about",
 				"status": "published",
 				"data": {
-					"title": "About",
+					"title": "About QCP",
 					"content": [
 						{
 							"_type": "block",
@@ -249,9 +249,14 @@
 							"children": [
 								{
 									"_type": "span",
-									"text": "A place for writing about software, design, and the occasional stray thought. No posting schedule, no newsletter funnel. Just things I wanted to write down."
+									"text": "QCP is the parent company behind RapidReg, LabelPrinters.ie, and Vyzn Print -- three complementary businesses built in Ireland."
 								}
 							]
+						},
+						{
+							"_type": "block",
+							"style": "h2",
+							"children": [{ "_type": "span", "text": "RapidReg" }]
 						},
 						{
 							"_type": "block",
@@ -259,7 +264,37 @@
 							"children": [
 								{
 									"_type": "span",
-									"text": "Built with Astro and EmDash. The source is open if you want to see how it works."
+									"text": "RapidReg is an all-in-one event registration platform that includes a customized website, data management, tickets, and badge printing and scanning services. It gives organizers everything they need to run an event from a single platform, similar to Eventbrite and RocketRez."
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"style": "h2",
+							"children": [{ "_type": "span", "text": "LabelPrinters.ie" }]
+						},
+						{
+							"_type": "block",
+							"style": "normal",
+							"children": [
+								{
+									"_type": "span",
+									"text": "LabelPrinters.ie sells, services, and maintains label printing machines for businesses across a wide range of applications."
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"style": "h2",
+							"children": [{ "_type": "span", "text": "Vyzn Print" }]
+						},
+						{
+							"_type": "block",
+							"style": "normal",
+							"children": [
+								{
+									"_type": "span",
+									"text": "Vyzn Print handles all types of printing, from cards to large-format printing for events."
 								}
 							]
 						}
